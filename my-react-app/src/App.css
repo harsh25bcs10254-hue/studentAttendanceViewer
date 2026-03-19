@@ -1,0 +1,118 @@
+/* Container & Background Setup */
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+h2 {
+  color: #ffffff;
+  text-align: center;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+/* Controls & Buttons */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  background: #2d3748;
+  color: #a0aec0;
+  border: 1px solid #4a5568;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background: #4a5568;
+  color: white;
+}
+
+button.active {
+  background: #646cff;
+  color: white;
+  border-color: #646cff;
+}
+
+.checkbox-label {
+  color: #a0aec0;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* Table Styling */
+.table-container {
+  background: transparent;
+  border-top: 1px solid #4a5568;
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th {
+  text-align: left;
+  color: #718096;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 15px;
+}
+
+td {
+  padding: 15px;
+  border-bottom: 1px solid #2d3748;
+  vertical-align: middle;
+}
+
+/* The White Names Fix */
+.student-name {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* Selection Highlight Fix */
+.selected-row {
+  background-color: #f6e05e !important;
+}
+
+.selected-row .student-name,
+.selected-row .attendance-cell {
+  color: #1a202c !important; /* Turns text black when background is yellow */
+}
+
+/* Status Pills */
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.present { background: rgba(72, 187, 120, 0.2); color: #68d391; }
+.absent { background: rgba(245, 101, 101, 0.2); color: #fc8181; }
+
+.attendance-cell {
+  font-weight: 600;
+}
